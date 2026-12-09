@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="पंढरपूर आणि परिसरातील ताज्या बातम्या, स्थानिक घडामोडी आणि महत्त्वाच्या अपडेट्स.">
+  <meta name="theme-color" content="#8b1018">
+  <title>पंढरपूर न्यूज | Pandharpur News</title>
+  <style>
+    :root{--red:#8b1018;--red2:#b51f2a;--ink:#20232a;--muted:#667085;--bg:#f4f6f8;--line:#e5e7eb;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Devanagari",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}.top{background:#26080b;color:#fff;font-size:13px;padding:7px 4%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:var(--white);border-bottom:4px solid var(--red);padding:14px 4%}
+    .head{max-width:1150px;margin:auto;display:flex;align-items:center;gap:14px}.logo{width:58px;height:58px;border-radius:50%;background:var(--red);color:white;display:grid;place-items:center;font-size:25px;font-weight:bold;flex:none}
+    h1{font-size:clamp(22px,4vw,34px);margin:0;color:var(--red);line-height:1.2}.tag{margin:3px 0 0;color:var(--muted);font-size:13px}
+    nav{background:var(--red);color:#fff;padding:0 4%;position:sticky;top:0;z-index:5}
+    .navinner{max-width:1150px;margin:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.navinner a{padding:12px 14px;white-space:nowrap;font-weight:bold;font-size:14px}.navinner a:hover{background:var(--red2)}
+    .wrap{max-width:1150px;margin:18px auto;padding:0 14px}.ticker{background:#fff;border:1px solid var(--line);display:flex;align-items:center;overflow:hidden;margin-bottom:18px}
+    .ticker b{background:#e11d2e;color:#fff;padding:10px 13px;white-space:nowrap}.ticker span{padding:8px 12px;color:#333;font-size:14px}
+    .hero{background:linear-gradient(120deg,#3b090d,#a91b25);color:#fff;padding:26px;border-radius:12px;margin-bottom:20px}.hero h2{font-size:clamp(23px,4vw,34px);margin:0 0 8px}.hero p{margin:0;color:#ffe8e8}
+    .sectiontitle{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--red);margin:22px 0 14px;padding-bottom:7px}.sectiontitle h2{margin:0;font-size:21px}.sectiontitle small{color:var(--muted)}
+    .tools{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.tools input,.tools select{border:1px solid #ccd1d8;border-radius:8px;padding:11px 12px;background:#fff;font-size:15px;min-width:0}.tools input{flex:1;min-width:190px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:11px;overflow:hidden;box-shadow:0 2px 7px #1018280b}.thumb{height:135px;background:linear-gradient(135deg,#f5d6d8,#e8edf4);display:grid;place-items:center;color:var(--red);font-size:40px}.content{padding:14px}.category{display:inline-block;background:#fff0f1;color:var(--red);font-size:12px;padding:3px 8px;border-radius:20px;font-weight:bold}.content h3{font-size:17px;line-height:1.45;margin:9px 0}.content p{color:var(--muted);font-size:14px;margin:0 0 10px}.meta{font-size:12px;color:#89909b}
+    .empty{background:#fff;padding:22px;text-align:center;border-radius:10px;color:var(--muted);grid-column:1/-1}
+    .about{background:#fff;border:1px solid var(--line);border-radius:10px;padding:17px;margin-top:22px}.about h2{margin:0 0 8px;font-size:20px;color:var(--red)}
+    footer{background:#21080a;color:#f7e9ea;margin-top:28px;padding:22px 4%;text-align:center;font-size:13px}footer p{margin:5px}
+    .btn{border:0;background:var(--red);color:#fff;padding:11px 15px;border-radius:8px;font-weight:bold;cursor:pointer}.btn:hover{background:var(--red2)}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:540px){.grid{grid-template-columns:1fr}.thumb{height:115px}.head{gap:10px}.logo{width:48px;height:48px}.top{font-size:12px}.hero{padding:20px}}
+  </style>
+</head>
+<body>
+  <div class="top"><span id="today">पंढरपूर, महाराष्ट्र</span><span>स्थानिक बातम्या • ताज्या घडामोडी</span></div>
+  <header>
+    <div class="head">
+      <div class="logo" aria-hidden="true">पं</div>
+      <div><h1>पंढरपूर न्यूज</h1><p class="tag">आपल्या शहराचा आवाज • Pandharpur News</p></div>
+    </div>
+  </header>
+  <nav aria-label="मुख्य मेनू"><div class="navinner">
+    <a href="#home">मुख्यपृष्ठ</a><a href="#latest">ताज्या बातम्या</a><a href="#local">स्थानिक</a><a href="#maharashtra">महाराष्ट्र</a><a href="#about">आमच्याबद्दल</a><a href="#contact">संपर्क</a>
+  </div></nav>
+  <main class="wrap" id="home">
+    <div class="ticker"><b>ब्रेकिंग न्यूज</b><span>पंढरपूर आणि परिसरातील बातम्यांसाठी आमच्याशी जोडलेले राहा.</span></div>
+    <section class="hero">
+      <h2>पंढरपूरच्या प्रत्येक घडामोडीवर आपली नजर!</h2>
+      <p>स्थानिक बातम्या, सामाजिक उपक्रम, शिक्षण, शेती, व्यापार आणि महत्त्वाच्या अपडेट्स एकाच ठिकाणी.</p>
+    </section>
+    <div class="tools">
+      <input id="search" type="search" placeholder="बातमी शोधा..." aria-label="बातमी शोधा">
+      <select id="category" aria-label="विभाग निवडा">
+        <option value="सर्व">सर्व विभाग</option><option>स्थानिक</option><option>महाराष्ट्र</option><option>शेती</option><option>शिक्षण</option><option>व्यापार</option>
+      </select>
+    </div>
+    <section id="latest">
+      <div class="sectiontitle"><h2>ताज्या बातम्या</h2><small>नमुना बातम्या</small></div>
+      <div class="grid" id="newsGrid" aria-live="polite"></div>
+    </section>
+    <section class="about" id="about">
+      <h2>पंढरपूर न्यूज बद्दल</h2>
+      <p>पंढरपूर व परिसरातील नागरिकांपर्यंत स्थानिक आणि महत्त्वाची माहिती पोहोचवण्यासाठी हे डिजिटल न्यूज पोर्टल तयार केले आहे. येथे बातम्या प्रकाशित करण्यापूर्वी त्यांची सत्यता आणि स्रोत तपासणे आवश्यक आहे.</p>
+    </section>
+    <section class="about" id="contact">
+      <h2>बातमी / जाहिरातीसाठी संपर्क</h2>
+      <p>आपली बातमी, सूचना किंवा जाहिरात पाठवण्यासाठी खालील ई-मेलवर संपर्क साधा.</p>
+      <p><strong>ई-मेल:</strong> dkamble207@gmail.com</p>
+      <p><strong>WhatsApp:</strong> 7738337217</p>
+      <a class="btn" href="https://wa.me/917738337217?text=%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%AC%E0%A4%BE%E0%A4%A4%E0%A4%AE%E0%A5%80%20%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A4%B5%E0%A4%BE%E0%A4%AF%E0%A4%9A%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87" target="_blank" rel="noopener">WhatsApp वर संपर्क करा</a>
+    </section>
+  </main>
+  <footer><p>© <span id="year"></span> पंढरपूर न्यूज. सर्व हक्क राखीव.</p><p>जबाबदार पत्रकारिता • सत्य माहिती • स्थानिक आवाज</p></footer>
+  <script>
+    // खालील बातम्या केवळ डेमोसाठी आहेत. प्रकाशित करण्यापूर्वी खरी माहिती भरा.
+    const news = [
+      {title:"पंढरपूरच्या स्थानिक बातम्यांसाठी डिजिटल व्यासपीठ",category:"स्थानिक",date:"डेमो",desc:"या ठिकाणी पंढरपूर शहर आणि परिसरातील पडताळलेली स्थानिक बातमी लिहा.",icon:"📰"},
+      {title:"शेतकरी आणि कृषी क्षेत्रातील महत्त्वाच्या घडामोडी",category:"शेती",date:"डेमो",desc:"शेती, बाजारभाव किंवा कृषीविषयक सत्यापित माहिती येथे प्रसिद्ध करा.",icon:"🌾"},
+      {title:"विद्यार्थी आणि शिक्षण क्षेत्रातील अपडेट्स",category:"शिक्षण",date:"डेमो",desc:"शाळा, महाविद्यालय, परीक्षा आणि शैक्षणिक उपक्रमांची माहिती येथे द्या.",icon:"🎓"},
+      {title:"व्यापार आणि स्थानिक व्यवसाय",category:"व्यापार",date:"डेमो",desc:"स्थानिक व्यापारी, बाजारपेठ आणि व्यवसायविषयक बातम्या येथे द्या.",icon:"🏪"},
+      {title:"महाराष्ट्रातील महत्त्वाच्या घडामोडी",category:"महाराष्ट्र",date:"डेमो",desc:"विश्वसनीय स्रोतांवर आधारित महाराष्ट्रातील बातमी येथे लिहा.",icon:"📢"},
+      {title:"सामाजिक उपक्रम आणि नागरिकांचे प्रश्न",category:"स्थानिक",date:"डेमो",desc:"नागरिकांचे प्रश्न, सामाजिक कार्य आणि सार्वजनिक उपक्रमांची माहिती द्या.",icon:"🤝"}
+    ];
+    const grid=document.getElementById("newsGrid"), search=document.getElementById("search"), category=document.getElementById("category");
+    function render(){
+      const q=search.value.trim().toLocaleLowerCase("mr"), c=category.value;
+      const filtered=news.filter(n=>(c==="सर्व"||n.category===c)&&(`${n.title} ${n.desc} ${n.category}`).toLocaleLowerCase("mr").includes(q));
+      grid.innerHTML=filtered.length?filtered.map(n=>`<article class="card"><div class="thumb" aria-hidden="true">${n.icon}</div><div class="content"><span class="category">${n.category}</span><h3>${n.title}</h3><p>${n.desc}</p><div class="meta">${n.date}</div></div></article>`).join(""):'<div class="empty">या शोधासाठी बातमी सापडली नाही.</div>';
+    }
+    search.addEventListener("input",render);category.addEventListener("change",render);render();
+    document.getElementById("year").textContent=new Date().getFullYear();
+    document.getElementById("today").textContent=new Date().toLocaleDateString("mr-IN",{weekday:"long",year:"numeric",month:"long",day:"numeric"})+" • पंढरपूर";
+  </script>
+</body>
+</html>
